@@ -11,6 +11,7 @@ import GuidesThanksPage from './components/GuidesThanksPage'
 import QuickFixPage from './components/QuickFixPage.jsx'
 import FreeGuidesLanding from './components/FreeGuidesLanding.jsx'
 import TeamPage from './components/TeamPage.jsx'
+import Better100Page from './components/Better100Page.jsx'
 import TeamWelcomePage from './components/TeamWelcomePage.jsx'
 import TeamCancelPage from './components/TeamCancelPage.jsx'
 import PlansPage from './components/PlansPage'
@@ -251,6 +252,7 @@ function App() {
       <Tracker />
       <Routes>
         <Route path="/free-guides" element={<FreeGuidesLanding />} />
+        <Route path="/better-100" element={<Better100Page />} />
         <Route path="/*" element={<AppContent />} />
       </Routes>
     </Router>
