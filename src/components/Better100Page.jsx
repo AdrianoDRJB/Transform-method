@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { CheckCircle, ShieldCheck, Copy, Check, Mail } from 'lucide-react';
+import { CheckCircle, ShieldCheck, Copy, Check, Mail, ArrowDown } from 'lucide-react';
 
 // Pagina escondida da promocao de 100 dias, so para a lista de e-mail.
 // Fora do menu, do rodape e do sitemap. Pede aos buscadores para nao indexar (meta aqui e
@@ -66,17 +66,20 @@ const Better100Page = () => {
   return (
     <div className="min-h-screen bg-[#0b140f] text-white">
       {/* Hero */}
-      <div className="bg-gradient-to-r from-[#0f3f26] to-[#1b5e3a] py-14">
+      <div className="bg-gradient-to-b from-[#0f3f26] to-[#0b140f] pt-10 pb-12">
         <div className="max-w-2xl mx-auto px-5 text-center">
-          <p className="text-[#49c274] font-bold text-sm uppercase tracking-wider mb-3">TRANSFORM · Private page for my email list</p>
-          <h1 className="text-4xl sm:text-5xl font-black leading-tight mb-4">100 days free. Only for my list.</h1>
-          <p className="text-xl text-white/80">
+          <p className="text-[#49c274] font-bold text-sm uppercase tracking-wider mb-3">Adriano | Nutrition Coach · Only for my email list</p>
+          <h1 className="text-3xl sm:text-4xl font-black leading-tight mb-4">100 days free. Only for my list.</h1>
+          <p className="text-lg sm:text-xl text-white/80 mb-5">
             Pick your plan, save your card, and nothing is charged until day 101.
+          </p>
+          <p className="text-center text-white/60 text-sm flex items-center justify-center gap-2">
+            <ArrowDown className="w-4 h-4" /> Your code and plans are right below
           </p>
         </div>
       </div>
 
-      <div className="max-w-2xl mx-auto px-5 py-12">
+      <div className="max-w-2xl mx-auto px-5 pb-12">
         {/* Promo code */}
         <div className="bg-[#12201a] border-2 border-[#49c274] rounded-2xl p-6 mb-10 text-center">
           <p className="text-[#49c274] font-bold text-sm uppercase tracking-wider mb-2">Your promo code</p>
@@ -147,11 +150,17 @@ const Better100Page = () => {
 
         {/* Story */}
         <div className="bg-[#12201a] border border-white/10 rounded-2xl p-6 mb-8">
-          <h2 className="text-2xl font-bold mb-3">A bit about me</h2>
+          <h2 className="text-2xl font-bold mb-3">I built this by living it</h2>
+          <img
+            src="/transformations/adriano-transformation.jpg"
+            alt="Adriano, before and after"
+            className="w-full rounded-xl mb-4"
+            loading="lazy"
+          />
           {story.map((t) => (
             <p key={t} className="text-white/85 text-lg mb-3">{t}</p>
           ))}
-          <p className="text-white/60 text-sm">Individual results vary.</p>
+          <p className="text-white/60 text-sm">Individual results vary. Photos show my own results and are not a guarantee for you.</p>
         </div>
 
         {/* PS */}
