@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/api/questionnaire",
+      "destination": "/api/questionnaire"
+    },
+    {
       "source": "/api/subscribe",
       "destination": "/api/subscribe"
     },
@@ -32,6 +36,15 @@
   "headers": [
     {
       "source": "/better-100",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/before-our-call",
       "headers": [
         {
           "key": "X-Robots-Tag",
