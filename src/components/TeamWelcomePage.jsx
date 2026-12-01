@@ -1,5 +1,5 @@
 import React from 'react';
-import { CheckCircle, Calendar, ShieldCheck } from 'lucide-react';
+import { CheckCircle, Calendar, ShieldCheck, ClipboardList } from 'lucide-react';
 
 const BOOK_LINK = 'https://calendly.com/adriano-nutrition/new-meeting';
 
@@ -28,6 +28,21 @@ const TeamWelcomePage = () => (
           className="block w-full text-center bg-[#49c274] hover:bg-[#5dcf85] text-[#06140b] font-black text-lg py-4 rounded-xl transition-all"
         >
           Book a call
+        </a>
+      </div>
+
+      <div className="bg-[#12201a] border border-white/10 rounded-2xl p-5 mb-4">
+        <h2 className="text-[#49c274] font-bold text-lg mb-1 flex items-center gap-2">
+          <ClipboardList className="w-5 h-5" />Before our call, answer a few questions
+        </h2>
+        <p className="text-white/85 text-lg mb-4">
+          It takes a few minutes and lets us use our time talking about you. Answer what you can. No judgment.
+        </p>
+        <a
+          href="/before-our-call"
+          className="block w-full text-center border border-[#49c274] hover:bg-[#49c274] text-[#49c274] hover:text-[#06140b] font-bold text-lg py-3 rounded-xl transition-all"
+        >
+          Answer the questions
         </a>
       </div>
 
