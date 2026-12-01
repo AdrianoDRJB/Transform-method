@@ -70,7 +70,10 @@ const Better100Page = () => {
         <div className="max-w-2xl mx-auto px-5 text-center">
           <p className="text-[#49c274] font-bold text-sm uppercase tracking-wider mb-3">Adriano | Nutrition Coach · Only for my email list</p>
           <h1 className="text-3xl sm:text-4xl font-black leading-tight mb-4">100 days free. Only for my list.</h1>
-          <p className="text-lg sm:text-xl text-white/80 mb-5">
+          <p className="text-lg sm:text-xl text-white/80 mb-4">
+            Thank you for your interest and for trusting me with your email. This is my way of saying thanks.
+          </p>
+          <p className="text-lg text-white/80 mb-5">
             Pick your plan, save your card, and nothing is charged until day 101.
           </p>
           <p className="text-center text-white/60 text-sm flex items-center justify-center gap-2">
