@@ -170,6 +170,17 @@ const Better100Page = () => {
         <p className="text-white/85 text-lg">
           <span className="font-bold">PS.</span> I am not qualified to treat mental health. I only work with nutrition and training. But I am open to listening.
         </p>
+
+        {/* Cancel Anytime: discreto, mas visivel. Leva para a pagina que ja cancela pelo e-mail do checkout. */}
+        <div className="mt-12 pt-8 border-t border-white/10 text-center">
+          <p className="text-white/60 text-sm mb-3">Changed your mind? You can cancel at any time during the 100 days.</p>
+          <a
+            href="/team/cancel"
+            className="inline-block border border-white/40 hover:border-white text-white/90 hover:text-white font-semibold text-base py-3 px-6 rounded-xl transition-all"
+          >
+            Cancel Anytime
+          </a>
+        </div>
       </div>
     </div>
   );
